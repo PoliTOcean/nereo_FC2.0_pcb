@@ -5626,6 +5626,10 @@
 		(uuid "ebf775ab-4b59-4f47-8c9b-d6233596a898")
 	)
 	(no_connect
+		(at 116.84 116.84)
+		(uuid "ec15e249-2a24-498f-b045-56500649dc36")
+	)
+	(no_connect
 		(at 73.66 116.84)
 		(uuid "f561b3cd-bf15-4459-b6be-5a8e89ca3ddb")
 	)
@@ -5852,16 +5856,6 @@
 			(type default)
 		)
 		(uuid "23a50807-dd72-4ad4-aa4e-16f0b585f3ca")
-	)
-	(wire
-		(pts
-			(xy 116.84 116.84) (xy 116.84 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23b37614-562d-42c6-ade5-aa42ea9ab4c8")
 	)
 	(wire
 		(pts
@@ -7914,17 +7908,6 @@
 			(justify left)
 		)
 		(uuid "02abe313-f40b-4ed6-8dcb-4a0e769d50dc")
-	)
-	(hierarchical_label "DISARM"
-		(shape output)
-		(at 116.84 124.46 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "07c5651b-350f-47a9-91b9-9108c77ddb47")
 	)
 	(hierarchical_label "EXTI2"
 		(shape input)
